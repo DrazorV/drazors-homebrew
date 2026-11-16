@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Rev's Homebrew: Dragon Hoard Items</name>
-		<update version="1.0.1">
+		<update version="1.0.2">
 			<file name="items-revs-dragon-hoard.xml" url="https://raw.githubusercontent.com/DrazorV/drazors-homebrew/main/drazors-homebrew/items-revs-dragon-hoard.xml" />
 		</update>
 	</info>
@@ -283,8 +283,8 @@
 			<description>Black (acid). Cast Melf's acid arrow and vitriolic sphere once each without a spell slot.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" id="ID_PHB_SPELL_MELFS_ACID_ARROW" />
-			<grant type="Spell" id="ID_XGTE_SPELL_VITRIOLIC_SPHERE" />
+			<grant type="Spell" id="ID_PHB_SPELL_MELFS_ACID_ARROW" spellcasting="Wizard" prepared="true" />
+			<grant type="Spell" id="ID_XGTE_SPELL_VITRIOLIC_SPHERE" spellcasting="Wizard" prepared="true" />
 		</rules>
 	</element>
 
@@ -297,8 +297,8 @@
 			<description>Blue (lightning). Cast lightning bolt and storm sphere once each without a spell slot.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" id="ID_PHB_SPELL_LIGHTNING_BOLT" />
-			<grant type="Spell" id="ID_XGTE_SPELL_STORM_SPHERE" />
+			<grant type="Spell" id="ID_PHB_SPELL_LIGHTNING_BOLT" spellcasting="Wizard" prepared="true" />
+			<grant type="Spell" id="ID_XGTE_SPELL_STORM_SPHERE" spellcasting="Wizard" prepared="true" />
 		</rules>
 	</element>
 
@@ -311,8 +311,8 @@
 			<description>Green (poison). Cast ray of sickness and cloudkill once each without a spell slot.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" id="ID_PHB_SPELL_RAY_OF_SICKNESS" />
-			<grant type="Spell" id="ID_PHB_SPELL_CLOUDKILL" />
+			<grant type="Spell" id="ID_PHB_SPELL_RAY_OF_SICKNESS" spellcasting="Wizard" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_CLOUDKILL" spellcasting="Wizard" prepared="true" />
 		</rules>
 	</element>
 
@@ -325,8 +325,8 @@
 			<description>Red (fire). Cast Melf's minute meteors and wall of fire once each without a spell slot.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" id="ID_XGTE_SPELL_MELFS_MINUTE_METEORS" />
-			<grant type="Spell" id="ID_PHB_SPELL_WALL_OF_FIRE" />
+			<grant type="Spell" id="ID_XGTE_SPELL_MELFS_MINUTE_METEORS" spellcasting="Wizard" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_WALL_OF_FIRE" spellcasting="Wizard" prepared="true" />
 		</rules>
 	</element>
 
@@ -339,8 +339,8 @@
 			<description>White (cold). Cast Rime's binding ice and Ice Shield (fire shield, chill shield only) once each without a spell slot.</description>
 		</sheet>
 		<rules>
-			<grant type="Spell" id="ID_WOTC_FTOD_SPELL_RIMES_BINDING_ICE" />
-			<grant type="Spell" id="ID_PHB_SPELL_FIRE_SHIELD" />
+			<grant type="Spell" id="ID_WOTC_FTOD_SPELL_RIMES_BINDING_ICE" spellcasting="Wizard" prepared="true" />
+			<grant type="Spell" id="ID_PHB_SPELL_FIRE_SHIELD" spellcasting="Wizard" prepared="true" />
 		</rules>
 	</element>
 
