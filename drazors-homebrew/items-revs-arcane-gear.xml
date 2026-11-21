@@ -2,14 +2,14 @@
 <elements>
 	<info>
 		<name>Rev's Homebrew: Arcane Gear</name>
-		<update version="1.0.2">
+		<update version="1.0.3">
 			<file name="items-revs-arcane-gear.xml" url="https://raw.githubusercontent.com/DrazorV/drazors-homebrew/main/drazors-homebrew/items-revs-arcane-gear.xml" />
 		</update>
 	</info>
 
 	<!-- ===================== Gauntlets ===================== -->
 	<element name="Force Gauntlets" type="Weapon" source="Rev's Homebrew" id="ID_REV_WEAPON_FORCE_GAUNTLETS">
-		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE,ID_INTERNAL_DAMAGE_TYPE_FORCE</supports>
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE,ID_INTERNAL_DAMAGE_TYPE_FORCE</supports>
 		<description>
 			<p>Melee weapon.</p>
 		</description>
@@ -19,11 +19,12 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="slot">onehand</set>
 			<set name="damage" type="force">2d8</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_MELEE_WEAPONS</set>
 		</setters>
 	</element>
 
 	<element name="Fire Gauntlets" type="Weapon" source="Rev's Homebrew" id="ID_REV_WEAPON_FIRE_GAUNTLETS">
-		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_MELEE,ID_INTERNAL_DAMAGE_TYPE_FIRE</supports>
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_MELEE,ID_INTERNAL_DAMAGE_TYPE_FIRE</supports>
 		<description>
 			<p>Melee weapon.</p>
 			<p class="indent"><strong><em>Aflame.</em></strong> A target you hit is set aflame and takes 1d4 fire damage each round.</p>
@@ -37,12 +38,13 @@
 			<set name="weight" lb="0">0 lb.</set>
 			<set name="slot">onehand</set>
 			<set name="damage" type="fire">1d10</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_MELEE_WEAPONS</set>
 		</setters>
 	</element>
 
 	<!-- ===================== Arcane Bolt ===================== -->
 	<element name="Arcane Bolt" type="Weapon" source="Rev's Homebrew" id="ID_REV_WEAPON_ARCANE_BOLT">
-		<supports>ID_INTERNAL_WEAPON_CATEGORY_MARTIAL_RANGED,ID_INTERNAL_DAMAGE_TYPE_RADIANT</supports>
+		<supports>ID_INTERNAL_WEAPON_CATEGORY_SIMPLE_RANGED,ID_INTERNAL_DAMAGE_TYPE_RADIANT</supports>
 		<description>
 			<p>Ranged weapon. Range 60 ft.</p>
 			<p class="indent"><strong><em>Glow.</em></strong> A target you hit emits a magical glow until the start of your next turn. While it glows, the target can't become invisible.</p>
@@ -57,6 +59,7 @@
 			<set name="slot">onehand</set>
 			<set name="range">60</set>
 			<set name="damage" type="radiant">1d10</set>
+			<set name="proficiency">ID_PROFICIENCY_WEAPON_PROFICIENCY_SIMPLE_RANGED_WEAPONS</set>
 		</setters>
 	</element>
 
