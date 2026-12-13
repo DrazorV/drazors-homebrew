@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Rev's Homebrew: Dragon Hoard Items</name>
-		<update version="1.0.2">
+		<update version="1.0.3">
 			<file name="items-revs-dragon-hoard.xml" url="https://raw.githubusercontent.com/DrazorV/drazors-homebrew/main/drazors-homebrew/items-revs-dragon-hoard.xml" />
 		</update>
 	</info>
@@ -87,6 +87,33 @@
 		</setters>
 	</element>
 
+	<element name="Greatsword of the Black Doom (Ascendant)" type="Magic Item" source="Rev's Homebrew" id="ID_REV_GREATSWORD_OF_THE_BLACK_DOOM_ASCENDANT">
+		<description>
+			<p><em>Weapon (greatsword), legendary (requires attunement)</em></p>
+			<p>The sword takes the color of a dragon, and its element follows that color.</p>
+			<p class="indent"><strong><em>Ascendant.</em></strong> You gain a +3 bonus to attack and damage rolls made with this weapon.</p>
+			<p class="indent"><strong><em>Elemental Edge.</em></strong> A hit with this weapon deals an extra 2d6 damage of your element.</p>
+			<p class="indent"><strong><em>Doom Splash.</em></strong> When you roll a 20 on an attack roll with this weapon, you can choose any creatures within 5 feet of the target. Each of them takes 5 damage of your element.</p>
+			<p class="indent"><strong><em>Dragon's Fury (1/Long Rest).</em></strong> Dragon's Wake becomes Dragon's Fury. As an action, you slash a 60-foot cone of draconic energy. Each creature in the cone must make a DC 18 Dexterity saving throw, taking 12d6 damage of your element on a failed save, or half as much on a successful one. You can't use this property again until you finish a long rest.</p>
+			<div class="reference">
+					<div element="ID_WOTC_FTOD_INFORMATION_HOARD_MAGIC_ITEMS" />
+				</div>
+		</description>
+		<sheet usage="1/Long Rest" action="Action">
+			<description>Hits deal +2d6 damage of your element. Doom Splash. On a natural 20, creatures of your choice within 5 ft. of the target take 5 damage of your element. Dragon's Fury: 60 ft. cone, DC 18 Dex save, 12d6 damage of your element (half on a success).</description>
+		</sheet>
+		<setters>
+			<set name="category">Magic Weapons</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="6">6 lb.</set>
+			<set name="type" addition="greatsword">Weapon</set>
+			<set name="weapon">Greatsword</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="enhancement">3</set>
+		</setters>
+	</element>
+
 	<!-- ===================== Klauth's Staff of Brimstone ===================== -->
 	<element name="Klauth's Staff of Brimstone (Slumbering)" type="Magic Item" source="Rev's Homebrew" id="ID_REV_KLAUTHS_STAFF_OF_BRIMSTONE_SLUMBERING">
 		<description>
@@ -162,6 +189,42 @@
 		</description>
 		<sheet action="Bonus Action">
 			<description>Your speed increases by 10 ft. Draconic Displacement. Each time you expend a spell slot, you can teleport to a space you can see within 15 ft. Elemental Transformation (1 minute): +10 ft. speed, fit through 1-inch openings, only the Dash action, immune to nonmagical damage and your element; a creature entering or starting its turn in your space makes a Dex save vs. your spell save DC or takes 2d8 damage of your element.</description>
+		</sheet>
+		<setters>
+			<set name="category">Staffs</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="4">4 lb.</set>
+			<set name="slot">onehand</set>
+			<set name="weapon">Quarterstaff</set>
+			<set name="type">Staff</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+		</setters>
+		<rules>
+			<stat name="speed" value="10" />
+		</rules>
+	</element>
+
+	<element name="Klauth's Staff of Brimstone (Ascendant)" type="Magic Item" source="Rev's Homebrew" id="ID_REV_KLAUTHS_STAFF_OF_BRIMSTONE_ASCENDANT">
+		<description>
+			<p><em>Staff, legendary (requires attunement)</em></p>
+			<p>The staff carries a dragon's element.</p>
+			<p class="indent"><strong><em>Ascendant.</em></strong> Your speed increases by 10 feet.</p>
+			<p class="indent"><strong><em>Draconic Displacement.</em></strong> Each time you expend a spell slot, you can teleport to an unoccupied space within 30 feet of you. You no longer need to be able to see the space.</p>
+			<p class="indent"><strong><em>Elemental Transformation.</em></strong> As a bonus action, you take the form of your element for 1 minute and become partially incorporeal. For the duration:</p>
+			<ul>
+				<li>Your speed increases by an additional 10 feet, and you can move through an opening as narrow as 1 inch.</li>
+				<li>You can't take any action except the Dash action.</li>
+				<li>You are immune to nonmagical damage and to damage of your element.</li>
+				<li>A creature that enters your space during a turn or starts its turn there must succeed on a Dexterity saving throw against your spell save DC or take 2d8 damage of your element.</li>
+			</ul>
+			<p class="indent"><strong><em>Cosmic Reposition (Recharges after 2 Long Rests).</em></strong> As a reaction when another creature takes an action or makes an attack, you choose up to 10 willing creatures within 60 feet of you and teleport them as if you had cast the <em>teleport</em> spell. You can choose to teleport with them or not. You can't use this property again until you finish 2 long rests.</p>
+			<div class="reference">
+					<div element="ID_WOTC_FTOD_INFORMATION_HOARD_MAGIC_ITEMS" />
+				</div>
+		</description>
+		<sheet action="Bonus Action">
+			<description>Your speed increases by 10 ft. Draconic Displacement. Each time you expend a spell slot, you can teleport to a space within 30 ft. (you don't need to see it). Elemental Transformation (1 minute): +10 ft. speed, fit through 1-inch openings, only the Dash action, immune to nonmagical damage and your element; a creature entering or starting its turn in your space makes a Dex save vs. your spell save DC or takes 2d8 damage of your element. Cosmic Reposition (reaction, recharges after 2 long rests): when another creature takes an action or attack, teleport up to 10 willing creatures within 60 ft. as the teleport spell; you may go with them.</description>
 		</sheet>
 		<setters>
 			<set name="category">Staffs</set>
@@ -273,7 +336,47 @@
 		</rules>
 	</element>
 
-	<!-- Color choices for the Wakened tome. Each grants its two spells. -->
+	<element name="Lost Secrets of Icingdeath (Ascendant)" type="Magic Item" source="Rev's Homebrew" id="ID_REV_LOST_SECRETS_OF_ICINGDEATH_ASCENDANT">
+		<description>
+			<p><em>Wondrous item (tome), legendary (requires attunement)</em></p>
+			<p>The tome has consumed the energy of a young dragon and changed to fit that dragon's color. Choose the color when you attune to the tome.</p>
+			<p class="indent"><strong><em>Ascendant.</em></strong> You have advantage on initiative rolls.</p>
+			<p class="indent"><strong><em>Draconic Lore.</em></strong> You gain a +3 bonus to your spell save DC.</p>
+			<p class="indent"><strong><em>Elemental Focus.</em></strong> When you roll damage for a spell that deals damage of the tome's element, you can reroll any 1s on those damage dice.</p>
+			<p class="indent"><strong><em>Draconic Secrets.</em></strong> Two spells appear in the tome, based on its color. They are always prepared, they don't count against the number of spells you can prepare, and you can cast each of them once without expending a spell slot. You regain the ability to do so when you finish a long rest.</p>
+			<table>
+				<thead><tr><td>Color</td><td>Spells</td></tr></thead>
+				<tr><td>Black</td><td><em>Melf's acid arrow</em>, <em>vitriolic sphere</em></td></tr>
+				<tr><td>Blue</td><td><em>lightning bolt</em>, <em>storm sphere</em></td></tr>
+				<tr><td>Green</td><td><em>ray of sickness</em>, <em>cloudkill</em></td></tr>
+				<tr><td>Red</td><td><em>Melf's minute meteors</em>, <em>wall of fire</em></td></tr>
+				<tr><td>White</td><td><em>Rime's binding ice</em>, Ice Shield (<em>fire shield</em>, chill shield only)</td></tr>
+			</table>
+			<p class="indent"><strong><em>Knowledge of Icingdeath (1/Long Rest).</em></strong> When you cast a spell of any level, you can call upon the knowledge of Icingdeath. You expend the spell slot as normal, but the spell is cast as if you had used a 9th-level spell slot. You can't use this property again until you finish a long rest.</p>
+			<div class="reference">
+					<div element="ID_WOTC_FTOD_INFORMATION_HOARD_MAGIC_ITEMS" />
+				</div>
+		</description>
+		<sheet usage="1/Long Rest">
+			<description>Advantage on initiative rolls. +3 spell save DC. Reroll 1s on damage dice of spells that deal the tome's element. Draconic Secrets: cast each of the tome's two spells once per long rest without a spell slot. Knowledge of Icingdeath: when you cast a spell of any level, it is cast at 9th level instead (you expend the slot you chose).</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="weight" lb="5">5 lb.</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="slot">misc</set>
+		</setters>
+		<rules>
+			<stat name="spellcasting:dc" value="3" />
+			<grant type="Spell" id="ID_DHC_SPELL_DETHRONE" spellcasting="Wizard" prepared="true" />
+			<select type="Class Feature" name="Lost Secrets of Icingdeath, Color" supports="Icingdeath Color" />
+		</rules>
+	</element>
+
+	<!-- Color choices for the Wakened and Ascendant tome. Each grants its two spells. -->
 	<element name="Icingdeath Color: Black" type="Class Feature" source="Rev's Homebrew" id="ID_REV_ICINGDEATH_COLOR_BLACK">
 		<supports>Icingdeath Color</supports>
 		<description>
@@ -424,6 +527,37 @@
 		<rules>
 			<stat name="ac:misc" value="1" />
 			<stat name="hp" value="15" />
+		</rules>
+	</element>
+
+	<element name="Venom's Gilded Jewels (Ascendant)" type="Magic Item" source="Rev's Homebrew" id="ID_REV_VENOMS_GILDED_JEWELS_ASCENDANT">
+		<description>
+			<p><em>Wondrous item (jewelry), legendary (requires attunement)</em></p>
+			<p>The jewels carry a dragon's element.</p>
+			<p class="indent"><strong><em>Ascendant.</em></strong></p>
+			<p class="indent"><strong><em>Bravery.</em></strong> You have advantage on saving throws against being charmed or frightened.</p>
+			<p class="indent"><strong><em>Tough Skin.</em></strong> You gain a +1 bonus to AC, and your hit point maximum increases by 20.</p>
+			<p class="indent"><strong><em>Aura of Bravery.</em></strong> Creatures of your choice within 30 feet of you also gain the benefit of Bravery.</p>
+			<p class="indent"><strong><em>Jewels' Protection (1/Long Rest).</em></strong> As a reaction when you are hit by damage of your element, you take no damage and instead regain hit points equal to the damage you would have taken. You can't use this property again until you finish a long rest.</p>
+			<p class="indent"><strong><em>Draconic Protector (1/Long Rest).</em></strong> As a bonus action, you choose up to 4 creatures you can see within 60 feet of you. Each of them must succeed on a Charisma saving throw against your spell save DC. You and each creature that fails the save are teleported to a temporal demiplane for up to 1 minute, a desolate arena full of dead bodies. A creature in the demiplane can repeat the saving throw at the end of each of its turns, returning to the material plane on a success. You can leave the demiplane freely at the end of any creature's turn, but doing so ends the effect and teleports the remaining creatures back. You can't use this property again until you finish a long rest.</p>
+			<div class="reference">
+					<div element="ID_WOTC_FTOD_INFORMATION_HOARD_MAGIC_ITEMS" />
+				</div>
+		</description>
+		<sheet usage="1/Long Rest each">
+			<description>Bravery. You and creatures of your choice within 30 ft. have advantage on saves against being charmed or frightened. +1 AC, +20 hit point maximum. Jewels' Protection (reaction): when hit by damage of your element, take none and heal that much instead. Draconic Protector (bonus action): up to 4 creatures you can see within 60 ft. make a Charisma save vs. your spell save DC; you and each creature that fails go to a temporal demiplane for up to 1 minute (repeat the save at the end of each of their turns; you can leave at the end of any creature's turn, which ends the effect).</description>
+		</sheet>
+		<setters>
+			<set name="category">Wondrous Items</set>
+			<set name="cost" currency="gp">0</set>
+			<set name="type">Wondrous Item</set>
+			<set name="attunement">true</set>
+			<set name="rarity">Legendary</set>
+			<set name="slot">neck</set>
+		</setters>
+		<rules>
+			<stat name="ac:misc" value="1" />
+			<stat name="hp" value="20" />
 		</rules>
 	</element>
 </elements>
