@@ -2,7 +2,7 @@
 <elements>
 	<info>
 		<name>Drazor's Homebrew: Weapons</name>
-		<update version="2.4.1">
+		<update version="2.4.2">
 			<file name="items-weapons.xml" url="https://raw.githubusercontent.com/DrazorV/drazors-homebrew/main/drazors-homebrew/items-weapons.xml" />
 		</update>
 	</info>
@@ -15,7 +15,7 @@
 			<p>Forged from the mighty scale of Iymrith, the ancient blue Dragon of Statues reigning over the desolate expanse of the desert Anauroch, this dagger holds unparalleled power.</p>
 			<p>Its core, a formidable eight-inch blade, bears a razor-sharp edge reminiscent of the dragon's own claws, its steel infused with an electric cobalt hue resonating with the dragon's presence. At its hilt, a meticulously crafted blue dragon's head emerges, an awe-inspiring symbol of the weapon's origins and the dominance of Iymrith.</p>
 			<p>The Fang was once the arcane focus of Amtar Rajul. Since his death it has passed to his brother, Umtar, and the slumbering dragon within has begun to answer to a new bearer.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the dagger. "Your element" below refers to that choice.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the dagger. "Your element" below refers to that choice.</p>
 			<p class="indent"><strong><em>Slumbering.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 1d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><em>In Borealis the Fang's attunement and properties live on the separate item "Fang of the Dragon of Statues: Bond (Slumbering)". Equip and attune the Bond (it is worn, so your hands stay free), and equip this dagger only when you wield it. Don't attune the dagger itself.</em></p>
@@ -40,7 +40,7 @@
 			<p>Forged from the mighty scale of Iymrith, the ancient blue Dragon of Statues reigning over the desolate expanse of the desert Anauroch, this dagger holds unparalleled power.</p>
 			<p>Its core, a formidable eight-inch blade, bears a razor-sharp edge reminiscent of the dragon's own claws, its steel infused with an electric cobalt hue resonating with the dragon's presence. At its hilt, a meticulously crafted blue dragon's head emerges, an awe-inspiring symbol of the weapon's origins and the dominance of Iymrith.</p>
 			<p>The Fang was once the arcane focus of Amtar Rajul. Since his death it has passed to his brother, Umtar, and the slumbering dragon within has begun to answer to a new bearer.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the Bond. "Your element" below refers to that choice.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the Bond. "Your element" below refers to that choice.</p>
 			<p class="indent"><strong><em>Slumbering.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 1d6 damage of your element. This requires no reaction.</p>
 			<div class="reference">
@@ -64,7 +64,7 @@
 		<description>
 			<p><em>Weapon (dagger), legendary (requires attunement)</em></p>
 			<p>Sparks of cobalt lightning crawl along the blade, and the eyes of the dragon's head on the hilt begin to glow.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the dagger.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the dagger.</p>
 			<p class="indent"><strong><em>Stirring.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 1d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><strong><em>Draconic Might.</em></strong> While you are attuned to the Fang and carry it on your person, you gain a +1 bonus to the attack rolls and damage rolls of all your weapon attacks and spell attacks, including attacks with other weapons.</p>
@@ -89,7 +89,7 @@
 			<p><em>Wondrous item, legendary (requires attunement)</em></p>
 			<p>The bond between the Fang of the Dragon of Statues and its bearer. Equip it (worn) and attune to it while you have the Fang on your person, whether the dagger is in your hand or not. It holds the Fang's attunement and properties; the dagger item is only the weapon you attack with.</p>
 			<p>Sparks of cobalt lightning crawl along the blade, and the eyes of the dragon's head on the hilt begin to glow.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the Bond.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the Bond.</p>
 			<p class="indent"><strong><em>Stirring.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 1d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><strong><em>Draconic Might.</em></strong> While you are attuned to the Fang and carry it on your person, you gain a +1 bonus to the attack rolls and damage rolls of all your weapon attacks and spell attacks, including attacks with other weapons.</p>
@@ -136,7 +136,7 @@
 		<description>
 			<p><em>Weapon (dagger), legendary (requires attunement)</em></p>
 			<p>Iymrith's fury is fully awake. Storm light pours from the blade, and those who meet the eyes of the dragon's head feel the ancient wyrm looking back at them.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the dagger.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the dagger.</p>
 			<p class="indent"><strong><em>Wakened.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 2d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><strong><em>Draconic Might.</em></strong> While you are attuned to the Fang and carry it on your person, you gain a +2 bonus to the attack rolls and damage rolls of all your weapon attacks and spell attacks, including attacks with other weapons.</p>
@@ -162,7 +162,7 @@
 			<p><em>Wondrous item, legendary (requires attunement)</em></p>
 			<p>The bond between the Fang of the Dragon of Statues and its bearer. Equip it (worn) and attune to it while you have the Fang on your person, whether the dagger is in your hand or not. It holds the Fang's attunement and properties; the dagger item is only the weapon you attack with.</p>
 			<p>Iymrith's fury is fully awake. Storm light pours from the blade, and those who meet the eyes of the dragon's head feel the ancient wyrm looking back at them.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the Bond.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the Bond.</p>
 			<p class="indent"><strong><em>Wakened.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 2d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><strong><em>Draconic Might.</em></strong> While you are attuned to the Fang and carry it on your person, you gain a +2 bonus to the attack rolls and damage rolls of all your weapon attacks and spell attacks, including attacks with other weapons.</p>
@@ -209,7 +209,7 @@
 		<description>
 			<p><em>Weapon (dagger), legendary (requires attunement)</em></p>
 			<p>Iymrith's dominion is complete. The blade hums with the whole fury of the Dragon of Statues, and the world bends to the will of whoever holds it.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the dagger. "Your element" below refers to that choice.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the dagger. "Your element" below refers to that choice.</p>
 			<p class="indent"><strong><em>Ascendant.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 2d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><strong><em>Draconic Might.</em></strong> While you are attuned to the Fang and carry it on your person, you gain a +3 bonus to the attack rolls and damage rolls of all your weapon attacks and spell attacks, including attacks with other weapons.</p>
@@ -219,7 +219,7 @@
 			<p class="indent">The battlefield changes according to the color of your element, and the effect applies to the creatures you chose:</p>
 			<ul>
 				<li><strong>Red (fire):</strong> extreme heat. Each chosen creature gains 1 level of exhaustion.</li>
-				<li><strong>Blue (lightning, thunder):</strong> clouds gather and a thunderstorm begins. Each chosen creature is deafened.</li>
+				<li><strong>Blue (lightning):</strong> clouds gather and a thunderstorm begins. Each chosen creature is deafened.</li>
 				<li><strong>Green (poison):</strong> poison clouds fill the air. Each chosen creature has its vision heavily obscured.</li>
 				<li><strong>Black (acid):</strong> the Domain fills with spectral water. Each chosen creature can't speak unless it can breathe water, and only creatures with a swimming speed can move vertically.</li>
 				<li><strong>White (cold):</strong> a flash freeze turns the ground into difficult terrain for each chosen creature.</li>
@@ -244,7 +244,7 @@
 			<p><em>Wondrous item, legendary (requires attunement)</em></p>
 			<p>The bond between the Fang of the Dragon of Statues and its bearer. Equip it (worn) and attune to it while you have the Fang on your person, whether the dagger is in your hand or not. It holds the Fang's attunement and properties; the dagger item is only the weapon you attack with.</p>
 			<p>Iymrith's dominion is complete. The blade hums with the whole fury of the Dragon of Statues, and the world bends to the will of whoever holds it.</p>
-			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or thunder (Iymrith's own element is lightning). Choose it when you attune to the Bond.</p>
+			<p class="indent"><strong><em>Element.</em></strong> The Fang channels one element: acid, cold, fire, lightning or poison (Iymrith's own element is lightning). Choose it when you attune to the Bond.</p>
 			<p class="indent"><strong><em>Ascendant.</em></strong></p>
 			<p class="indent"><strong><em>Dragon's Revenge.</em></strong> Once per turn, when you are hit by an attack made by a creature within 10 feet of you, the attacker takes 2d6 damage of your element. This requires no reaction.</p>
 			<p class="indent"><strong><em>Draconic Might.</em></strong> While you are attuned to the Fang and carry it on your person, you gain a +3 bonus to the attack rolls and damage rolls of all your weapon attacks and spell attacks, including attacks with other weapons.</p>
@@ -254,7 +254,7 @@
 			<p class="indent">The battlefield changes according to the color of your element, and the effect applies to the creatures you chose:</p>
 			<ul>
 				<li><strong>Red (fire):</strong> extreme heat. Each chosen creature gains 1 level of exhaustion.</li>
-				<li><strong>Blue (lightning, thunder):</strong> clouds gather and a thunderstorm begins. Each chosen creature is deafened.</li>
+				<li><strong>Blue (lightning):</strong> clouds gather and a thunderstorm begins. Each chosen creature is deafened.</li>
 				<li><strong>Green (poison):</strong> poison clouds fill the air. Each chosen creature has its vision heavily obscured.</li>
 				<li><strong>Black (acid):</strong> the Domain fills with spectral water. Each chosen creature can't speak unless it can breathe water, and only creatures with a swimming speed can move vertically.</li>
 				<li><strong>White (cold):</strong> a flash freeze turns the ground into difficult terrain for each chosen creature.</li>
@@ -349,10 +349,23 @@
 		</rules>
 	</element>
 
-	<element name="Fang Element: Thunder" type="Class Feature" source="Rev's Homebrew" id="ID_DRAZ_FANG_ELEMENT_THUNDER">
+	<element name="Fang Element: Poison" type="Class Feature" source="Rev's Homebrew" id="ID_DRAZ_FANG_ELEMENT_POISON">
 		<supports>Fang Element</supports>
 		<description>
-			<p>The Fang of the Dragon of Statues channels thunder. Dragon's Revenge deals thunder damage, and you have resistance to thunder damage.</p>
+			<p>The Fang of the Dragon of Statues channels poison. Dragon's Revenge deals poison damage, and you have resistance to poison damage.</p>
+		</description>
+		<sheet>
+			<description>Your Fang element is poison: Dragon's Revenge deals poison damage; you resist poison damage.</description>
+		</sheet>
+		<rules>
+			<grant type="Condition" id="ID_INTERNAL_CONDITION_DAMAGE_RESISTANCE_POISON" />
+		</rules>
+	</element>
+
+	<element name="Fang Element: Thunder" type="Class Feature" source="Rev's Homebrew" id="ID_DRAZ_FANG_ELEMENT_THUNDER">
+		<supports>Fang Element (Retired)</supports>
+		<description>
+			<p>The Fang of the Dragon of Statues channels thunder. Thunder is no longer a Fang element: pick poison or another element instead. This entry stays only so older picks keep working. Dragon's Revenge deals thunder damage, and you have resistance to thunder damage.</p>
 		</description>
 		<sheet>
 			<description>Your Fang element is thunder: Dragon's Revenge deals thunder damage; you resist thunder damage.</description>
